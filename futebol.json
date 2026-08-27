@@ -1,0 +1,23 @@
+[
+    {
+        "id":1,
+        "nome":"Corinthians",
+        "vitorias":"3.200",
+        "empates":"1.400",
+        "derrotas":"1.300"
+    },
+    {
+        "id":2,
+        "nome":"Flamengo",
+        "vitorias":"3.000",
+        "empates":"1.500",
+        "derrotas":"1.200"
+    },
+    {
+        "id":3,
+        "nome":"Palmeiras",
+        "vitorias":"3.500",
+        "empates":"1.600",
+        "derrotas":"1.400"
+    }
+]

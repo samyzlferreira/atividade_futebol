@@ -1,0 +1,25 @@
+{
+  "name": "atividade_futebol",
+  "version": "1.0.0",
+  "description": "",
+  "main": "servidor/server.js",
+  "scripts": {
+    "dev": "node servidor/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samyzlferreira/atividade_futebol.git"
+  },
+  "keywords": [],
+  "author": "samyzlferreira",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/samyzlferreira/atividade_futebol/issues"
+  },
+  "homepage": "https://github.com/samyzlferreira/atividade_futebol#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
